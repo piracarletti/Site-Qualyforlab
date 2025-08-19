@@ -1,0 +1,642 @@
+index_html = """<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seu Site Profissional</title>
+  <meta name="description" content="Site institucional moderno e responsivo. Fácil de editar.">
+  <meta property="og:title" content="Seu Site Profissional">
+  <meta property="og:description" content="Site institucional moderno e responsivo.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="#" class="brand">
+        <span class="brand-mark">⦿</span>
+        <span class="brand-text">SuaMarca</span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <ul id="nav-menu" class="nav-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato" class="btn btn-primary">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Transformamos ideias em resultados</h1>
+        <p>Site institucional moderno, acessível e com foco em conversão. Edite facilmente textos, cores e imagens.</p>
+        <div class="actions">
+          <a href="#servicos" class="btn btn-primary">Conheça nossos serviços</a>
+          <a href="#contato" class="btn btn-ghost">Solicitar proposta</a>
+        </div>
+      </div>
+      <div class="hero-media" aria-hidden="true">
+        <div class="card kpi">
+          <strong>+120</strong>
+          <span>Projetos entregues</span>
+        </div>
+        <div class="card gradient"></div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section container">
+      <header class="section-header">
+        <h2>Sobre nós</h2>
+        <p>Especialistas em soluções digitais. Nosso processo combina estratégia, design e tecnologia.</p>
+      </header>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Nossa missão</h3>
+          <p>Gerar valor mensurável para o seu negócio com entregas rápidas e excelência técnica.</p>
+        </article>
+        <article class="card">
+          <h3>Nossos valores</h3>
+          <ul class="checklist">
+            <li>Transparência</li>
+            <li>Qualidade</li>
+            <li>Parceria de longo prazo</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="servicos" class="section container">
+      <header class="section-header">
+        <h2>Serviços</h2>
+        <p>Escolha o que melhor se encaixa na sua necessidade.</p>
+      </header>
+      <div class="cards-3">
+        <article class="card">
+          <h3>Sites institucionais</h3>
+          <p>Performance, SEO e acessibilidade. Pronto para conversão.</p>
+          <ul class="features">
+            <li>Layout responsivo</li>
+            <li>Otimizado para SEO</li>
+            <li>Integração com analytics</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Landing pages</h3>
+          <p>Campanhas com alto impacto e foco em leads.</p>
+          <ul class="features">
+            <li>Testes A/B</li>
+            <li>Integração com CRM</li>
+            <li>Copy orientada a conversão</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Consultoria</h3>
+          <p>Diagnóstico e plano de ação sob medida.</p>
+          <ul class="features">
+            <li>Workshops</li>
+            <li>Roadmap</li>
+            <li>Treinamentos</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section container">
+      <header class="section-header">
+        <h2>Portfólio</h2>
+        <p>Alguns exemplos recentes.</p>
+      </header>
+      <div class="gallery">
+        <figure class="shot"><img src="https://picsum.photos/seed/a/800/600" alt="Projeto 1"><figcaption>Projeto 1</figcaption></figure>
+        <figure class="shot"><img src="https://picsum.photos/seed/b/800/600" alt="Projeto 2"><figcaption>Projeto 2</figcaption></figure>
+        <figure class="shot"><img src="https://picsum.photos/seed/c/800/600" alt="Projeto 3"><figcaption>Projeto 3</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="depoimentos" class="section container">
+      <header class="section-header">
+        <h2>Depoimentos</h2>
+      </header>
+      <div class="testimonials">
+        <blockquote class="card">
+          <p>“Equipe extremamente profissional. Nosso site dobrou as conversões.”</p>
+          <footer>— Maria L., Diretora</footer>
+        </blockquote>
+        <blockquote class="card">
+          <p>“Entrega rápida e com excelente qualidade. Recomendo.”</p>
+          <footer>— João P., CEO</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="contato" class="section container">
+      <header class="section-header">
+        <h2>Fale conosco</h2>
+        <p>Preencha o formulário e retornaremos em breve.</p>
+      </header>
+      <form class="card contact-form" onsubmit="return handleSubmit(event)">
+        <div class="form-grid">
+          <label>Nome
+            <input type="text" name="nome" required placeholder="Seu nome" />
+          </label>
+          <label>Email
+            <input type="email" name="email" required placeholder="seu@email.com" />
+          </label>
+          <label>Telefone
+            <input type="tel" name="telefone" placeholder="(xx) xxxxx-xxxx" />
+          </label>
+          <label>Assunto
+            <input type="text" name="assunto" placeholder="Como podemos ajudar?" />
+          </label>
+          <label class="full">Mensagem
+            <textarea name="mensagem" rows="4" placeholder="Conte mais sobre seu projeto"></textarea>
+          </label>
+        </div>
+        <button class="btn btn-primary" type="submit">Enviar</button>
+        <p id="form-status" role="status" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>SuaMarca</strong>
+        <p>CNPJ 00.000.000/0000-00</p>
+        <p>Av. Exemplo, 123 - São Paulo/SP</p>
+      </div>
+      <div>
+        <nav class="footer-nav">
+          <a href="#sobre">Sobre</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#portfolio">Portfólio</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+      <div>
+        <p>&copy; <span id="year"></span> SuaMarca — Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+"""
+
+styles_css = """/* ====== Design System ====== */
+:root {
+  --bg: #0b0d12;
+  --surface: #121622;
+  --text: #e6e8ef;
+  --muted: #a6accd;
+  --primary: #5b8cff;
+  --primary-2: #3e6cf0;
+  --accent: #88ffc8;
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(180deg, #0b0d12 0%, #101522 100%);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container { width: min(1100px, 92%); margin-inline: auto; }
+
+/* Header / Nav */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  backdrop-filter: blur(8px);
+  background: rgba(16, 21, 34, .7);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+.nav { display: flex; align-items: center; justify-content: space-between; padding: .8rem 0; }
+.brand { display: inline-flex; align-items: center; gap: .5rem; text-decoration: none; color: var(--text); font-weight: 700; letter-spacing: .2px; }
+.brand-mark { display:inline-grid; place-items:center; width:28px; height:28px; background:linear-gradient(135deg, var(--primary), var(--accent)); border-radius: 50%; color:#0b0d12; }
+.nav-links { display: flex; list-style: none; gap: 1.2rem; margin: 0; padding: 0; }
+.nav-links a { color: var(--muted); text-decoration: none; font-weight: 500; }
+.nav-links a:hover, .nav-links a:focus { color: var(--text); }
+.menu-toggle { display:none; background: transparent; border: 1px solid rgba(255,255,255,.1); color: var(--text); padding: .5rem .8rem; border-radius: 10px; }
+
+/* Buttons */
+.btn { display: inline-block; padding: .8rem 1.1rem; border-radius: 999px; text-decoration: none; border: 1px solid rgba(255,255,255,.1); }
+.btn-primary { background: linear-gradient(135deg, var(--primary), var(--primary-2)); color: white; box-shadow: var(--shadow); }
+.btn-ghost { color: var(--text); background: transparent; }
+.btn:hover { transform: translateY(-1px); transition: transform .15s; }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: 2rem; padding: 4rem 0 2.5rem; }
+.hero h1 { font-size: clamp(2rem, 3vw + 1rem, 3.2rem); line-height: 1.1; margin: 0 0 1rem; }
+.hero p { color: var(--muted); margin: 0 0 1.5rem; }
+.actions { display: flex; gap: .8rem; flex-wrap: wrap; }
+.hero-media { position: relative; height: 280px; }
+.hero-media .card.kpi {
+  position: absolute; top: 0; right: 0; background: var(--surface); border-radius: var(--radius); padding: 1rem 1.2rem; box-shadow: var(--shadow);
+}
+.hero-media .card.kpi strong { font-size: 2rem; display:block; }
+.hero-media .card.kpi span { color: var(--muted); font-size: .9rem; }
+.hero-media .card.gradient {
+  position: absolute; inset: 20% 0 0 10%; border-radius: 32px;
+  background: radial-gradient(120px 80px at 60% 20%, rgba(91,140,255,.6), transparent 60%),
+              radial-gradient(120px 80px at 30% 80%, rgba(136,255,200,.5), transparent 60%),
+              linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+  border: 1px solid rgba(255,255,255,.08);
+}
+
+/* Sections */
+.section { padding: 3rem 0; }
+.section-header { text-align: center; margin-bottom: 1.8rem; }
+.section-header h2 { font-size: clamp(1.4rem, 2vw + .6rem, 2.2rem); margin: 0 0 .5rem; }
+.section-header p { color: var(--muted); margin: 0; }
+
+.card { background: var(--surface); border: 1px solid rgba(255,255,255,.08); border-radius: var(--radius); padding: 1.2rem; box-shadow: var(--shadow); }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+
+.features, .checklist { padding-left: 1.2rem; }
+.features li::marker { content: "— "; color: var(--accent); }
+.checklist li::marker { content: "✓ "; color: var(--accent); }
+
+/* Gallery */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.shot { margin: 0; overflow: hidden; border-radius: var(--radius); border: 1px solid rgba(255,255,255,.08); }
+.shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.shot:hover img { transform: scale(1.05); }
+.shot figcaption { padding: .6rem 1rem; font-size: .9rem; color: var(--muted); background: rgba(0,0,0,.2); }
+
+/* Testimonials */
+.testimonials { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+blockquote { margin: 0; }
+blockquote footer { color: var(--muted); margin-top: .5rem; }
+
+/* Contact */
+.contact-form .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.contact-form .form-grid .full { grid-column: 1 / -1; }
+input, textarea { width: 100%; padding: .8rem .9rem; border-radius: 12px; border: 1px solid rgba(255,255,255,.12); background: #0f1421; color: var(--text); }
+input::placeholder, textarea::placeholder { color: #7f86a3; }
+.form-status { margin-top: .8rem; color: var(--accent); min-height: 1.2rem; }
+
+/* Footer */
+.site-footer { border-top: 1px solid rgba(255,255,255,.08); padding: 2rem 0; background: rgba(0,0,0,.1); }
+.footer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.footer-nav { display: grid; gap: .4rem; }
+.footer-nav a { color: var(--muted); text-decoration: none; }
+.footer-nav a:hover { color: var(--text); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; }
+  .grid-2, .cards-3, .gallery, .testimonials, .contact-form .form-grid, .footer-grid { grid-template-columns: 1fr; }
+  .menu-toggle { display: inline-block; }
+  .nav-links { display: none; flex-direction: column; position: absolute; right: 4%; top: 60px; background: var(--surface); padding: .8rem; border-radius: 12px; border: 1px solid rgba(255,255,255,.08); }
+  .nav-links.show { display: flex; }
+}
+"""
+
+script_js = """// Navegação responsiva e pequenas melhorias de UX
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+const menuBtn = document.querySelector('.menu-toggle');
+const navLinks = document.getElementById('nav-menu');
+if (menuBtn && navLinks) {
+  menuBtn.addEventListener('click', () => {
+    const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+    menuBtn.setAttribute('aria-expanded', String(!expanded));
+    navLinks.classList.toggle('show');
+  });
+}
+
+// Formulário (exemplo: apenas feedback local)
+function handleSubmit(e) {
+  e.preventDefault();
+  const form = e.target;
+  const data = Object.fromEntries(new FormData(form));
+  const status = document.getElementById('form-status');
+  status.textContent = 'Obrigado! Recebemos sua mensagem.';
+  form.reset();
+  return false;
+}
+"""
+
+with open(os.path.join(html_dir, "index.html"), "w", encoding="utf-8") as f:
+    f.write(index_html)
+with open(os.path.join(html_dir, "styles.css"), "w", encoding="utf-8") as f:
+    f.write(styles_css)
+with open(os.path.join(html_dir, "script.js"), "w", encoding="utf-8") as f:
+    f.write(script_js)
+
+# -------------------- REACT VERSION (CDN, single file + styles) --------------------
+react_index = """<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seu Site Profissional (React)</title>
+  <meta name="description" content="SPA em React com layout profissional e fácil de editar.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚛️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- React via CDN para edição rápida sem build -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <script type="text/babel" data-type="module">
+    const { useState } = React;
+
+    const sections = [
+      { id: "inicio", label: "Início" },
+      { id: "sobre", label: "Sobre" },
+      { id: "servicos", label: "Serviços" },
+      { id: "portfolio", label: "Portfólio" },
+      { id: "depoimentos", label: "Depoimentos" },
+      { id: "contato", label: "Contato" },
+    ];
+
+    function Header({ onToggleMenu, isOpen }) {
+      return (
+        <header className="site-header">
+          <nav className="container nav">
+            <a href="#" className="brand">
+              <span className="brand-mark">⦿</span>
+              <span className="brand-text">SuaMarca</span>
+            </a>
+            <button className="menu-toggle" aria-expanded={isOpen} onClick={onToggleMenu}>Menu</button>
+            <ul id="nav-menu" className={"nav-links " + (isOpen ? "show" : "")}>
+              {sections.map(s => (
+                <li key={s.id}><a href={"#"+s.id}>{s.label}</a></li>
+              ))}
+              <li><a href="#contato" className="btn btn-primary">Contato</a></li>
+            </ul>
+          </nav>
+        </header>
+      );
+    }
+
+    function Hero() {
+      return (
+        <section id="inicio" className="hero container">
+          <div className="hero-text">
+            <h1>Transformamos ideias em resultados</h1>
+            <p>SPA em React com arquitetura simples, ótima base para evolução e SEO básico.</p>
+            <div className="actions">
+              <a href="#servicos" className="btn btn-primary">Conheça nossos serviços</a>
+              <a href="#contato" className="btn btn-ghost">Solicitar proposta</a>
+            </div>
+          </div>
+          <div className="hero-media" aria-hidden="true">
+            <div className="card kpi">
+              <strong>+120</strong>
+              <span>Projetos entregues</span>
+            </div>
+            <div className="card gradient"></div>
+          </div>
+        </section>
+      );
+    }
+
+    function SectionHeader({ title, children }) {
+      return (
+        <header className="section-header">
+          <h2>{title}</h2>
+          {children && <p>{children}</p>}
+        </header>
+      );
+    }
+
+    function Card({ title, children }) {
+      return (
+        <article className="card">
+          {title && <h3>{title}</h3>}
+          {children}
+        </article>
+      );
+    }
+
+    function Sobre() {
+      return (
+        <section id="sobre" className="section container">
+          <SectionHeader title="Sobre nós">Especialistas em soluções digitais. Estratégia, design e tecnologia.</SectionHeader>
+          <div className="grid-2">
+            <Card title="Nossa missão">
+              <p>Gerar valor mensurável para o seu negócio com entregas rápidas e excelência técnica.</p>
+            </Card>
+            <Card title="Nossos valores">
+              <ul className="checklist">
+                <li>Transparência</li>
+                <li>Qualidade</li>
+                <li>Parceria de longo prazo</li>
+              </ul>
+            </Card>
+          </div>
+        </section>
+      );
+    }
+
+    function Servicos() {
+      const itens = [
+        { t: "Sites institucionais", f: ["Layout responsivo", "SEO", "Analytics"] },
+        { t: "Landing pages", f: ["Testes A/B", "Integração CRM", "Copy de conversão"] },
+        { t: "Consultoria", f: ["Workshops", "Roadmap", "Treinamentos"] }
+      ];
+      return (
+        <section id="servicos" className="section container">
+          <SectionHeader title="Serviços">Escolha o que melhor se encaixa.</SectionHeader>
+          <div className="cards-3">
+            {itens.map((x, i) => (
+              <Card key={i} title={x.t}>
+                <ul className="features">
+                  {x.f.map((f, j) => <li key={j}>{f}</li>)}
+                </ul>
+              </Card>
+            ))}
+          </div>
+        </section>
+      );
+    }
+
+    function Portfolio() {
+      const imgs = ["a","b","c"];
+      return (
+        <section id="portfolio" className="section container">
+          <SectionHeader title="Portfólio">Alguns exemplos recentes.</SectionHeader>
+          <div className="gallery">
+            {imgs.map(seed => (
+              <figure key={seed} className="shot">
+                <img src={"https://picsum.photos/seed/" + seed + "/800/600"} alt={"Projeto " + seed.toUpperCase()} />
+                <figcaption>{"Projeto " + seed.toUpperCase()}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      );
+    }
+
+    function Depoimentos() {
+      return (
+        <section id="depoimentos" className="section container">
+          <SectionHeader title="Depoimentos" />
+          <div className="testimonials">
+            <blockquote className="card">
+              <p>“Equipe extremamente profissional. Nosso site dobrou as conversões.”</p>
+              <footer>— Maria L., Diretora</footer>
+            </blockquote>
+            <blockquote className="card">
+              <p>“Entrega rápida e com excelente qualidade. Recomendo.”</p>
+              <footer>— João P., CEO</footer>
+            </blockquote>
+          </div>
+        </section>
+      );
+    }
+
+    function Contato() {
+      const [status, setStatus] = useState("");
+      function onSubmit(e) {
+        e.preventDefault();
+        setStatus("Obrigado! Recebemos sua mensagem.");
+        e.target.reset();
+      }
+      return (
+        <section id="contato" className="section container">
+          <SectionHeader title="Fale conosco">Preencha o formulário e retornaremos em breve.</SectionHeader>
+          <form className="card contact-form" onSubmit={onSubmit}>
+            <div className="form-grid">
+              <label>Nome<input type="text" name="nome" required placeholder="Seu nome" /></label>
+              <label>Email<input type="email" name="email" required placeholder="seu@email.com" /></label>
+              <label>Telefone<input type="tel" name="telefone" placeholder="(xx) xxxxx-xxxx" /></label>
+              <label>Assunto<input type="text" name="assunto" placeholder="Como podemos ajudar?" /></label>
+              <label className="full">Mensagem<textarea name="mensagem" rows="4" placeholder="Conte mais sobre seu projeto"></textarea></label>
+            </div>
+            <button className="btn btn-primary" type="submit">Enviar</button>
+            <p className="form-status" aria-live="polite">{status}</p>
+          </form>
+        </section>
+      );
+    }
+
+    function Footer() {
+      const year = new Date().getFullYear();
+      return (
+        <footer className="site-footer">
+          <div className="container footer-grid">
+            <div>
+              <strong>SuaMarca</strong>
+              <p>CNPJ 00.000.000/0000-00</p>
+              <p>Av. Exemplo, 123 - São Paulo/SP</p>
+            </div>
+            <div>
+              <nav className="footer-nav">
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#portfolio">Portfólio</a>
+                <a href="#contato">Contato</a>
+              </nav>
+            </div>
+            <div>
+              <p>&copy; {year} SuaMarca — Todos os direitos reservados.</p>
+            </div>
+          </div>
+        </footer>
+      );
+    }
+
+    function App() {
+      const [open, setOpen] = useState(false);
+      return (
+        <>
+          <Header isOpen={open} onToggleMenu={() => setOpen(o => !o)} />
+          <main>
+            <Hero />
+            <Sobre />
+            <Servicos />
+            <Portfolio />
+            <Depoimentos />
+            <Contato />
+          </main>
+          <Footer />
+        </>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />);
+  </script>
+</body>
+</html>
+"""
+
+react_styles = styles_css  # reuse same CSS for consistency
+
+with open(os.path.join(react_dir, "index.html"), "w", encoding="utf-8") as f:
+    f.write(react_index)
+with open(os.path.join(react_dir, "styles.css"), "w", encoding="utf-8") as f:
+    f.write(react_styles)
+
+# -------------------- README --------------------
+readme = """# Site Profissional — HTML/CSS e React
+
+Este pacote contém duas versões do mesmo site:
+- **site-html/**: versão em HTML/CSS/JS puro
+- **site-react/**: versão SPA em React (via CDN), editável sem build
+
+## Como editar
+### HTML/CSS
+- Edite textos em `site-html/index.html`
+- Ajuste cores/tema em `site-html/styles.css` (variáveis CSS no topo)
+- Comportamentos simples em `site-html/script.js`
+
+### React
+- Edite a estrutura em `site-react/index.html` dentro do `<script type="text/babel">`
+- Estilos em `site-react/styles.css` (mesmas variáveis do HTML)
+
+## Como visualizar
+Basta abrir os arquivos `index.html` no navegador.
+"""
+
+with open(os.path.join(base_dir, "README-SITE.txt"), "w", encoding="utf-8") as f:
+    f.write(readme)
+
+# -------------------- ZIP FILES --------------------
+def zipdir(path, ziph):
+    for root, dirs, files in os.walk(path):
+        for file in files:
+            full_path = os.path.join(root, file)
+            arcname = os.path.relpath(full_path, os.path.dirname(path))
+            ziph.write(full_path, arcname)
+
+html_zip = os.path.join(base_dir, "site-html.zip")
+react_zip = os.path.join(base_dir, "site-react.zip")
+all_zip = os.path.join(base_dir, "site-completo.zip")
+
+for zpath, folder in [(html_zip, html_dir), (react_zip, react_dir)]:
+    with zipfile.ZipFile(zpath, 'w', zipfile.ZIP_DEFLATED) as z:
+        zipdir(folder, z)
+
+with zipfile.ZipFile(all_zip, 'w', zipfile.ZIP_DEFLATED) as z:
+    zipdir(html_dir, z)
+    zipdir(react_dir, z)
+    z.write(os.path.join(base_dir, "README-SITE.txt"), "README-SITE.txt")
+
+html_dir, react_dir, html_zip, react_zip, all_zip
